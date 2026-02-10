@@ -1,12 +1,27 @@
-<h1>CONTZACT</h1>
-<p>page de contact et tt </p>
+{% extends 'base.html.twig' %}
 
-<nav>
-    <a href="{{ path('accueil') }}">accueil</a> |
-    <a href="{{ path('about') }}">à propos</a>
-    <a href="{{ path('hello') }}">hola</a>
-<a href="{{ path('helloName', { name: 'Yahya' }) }}">
-    Dire bonjour
-</a>
-</nav>
-<hr>
+{% block title %}Contact{% endblock %}
+
+{% block body %}
+<section class="section">
+    <h1>Contact</h1>
+
+    <p>
+        Vous souhaitez me contacter pour une opportunité d’alternance,
+        un projet ou simplement échanger autour du développement ?
+    </p>
+
+    <p>
+        Je suis ouvert aux discussions techniques,
+        aux retours sur mes projets
+        et aux nouvelles opportunités.
+    </p>
+
+    <ul class="contact-list">
+        <li>📧 <a href="mailto:boubakeryahia27@gmail.com">boubakeryahia27@gmail.com</a></li>
+        <li>🌐 <a href="https://yahyaboubaker.com" target="_blank">yahyaboubaker.com</a></li>
+        <li>🐙 <a href="https://framagit.org/yahiaBoubaker" target="_blank">Framagit</a></li>
+        <li>💼 <a href="https://linkedin.com/in/yahia-boubaker" target="_blank">LinkedIn</a></li>
+    </ul>
+</section>
+{% endblock %}

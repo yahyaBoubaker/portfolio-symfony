@@ -4,44 +4,31 @@ namespace App\Controller;
 
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
-use Symfony\Component\Routing\Attribute\Route;
+use Symfony\Component\Routing\Annotation\Route;
 
-final class MainController extends AbstractController
+class MainController extends AbstractController
 {
     #[Route('/', name: 'accueil')]
-public function accueil(): Response
-{
-    return $this->render('main/accueil.html.twig', [
-    'controller_name' => 'MainController',
-]);
-}
+    public function accueil(): Response
+    {
+        return $this->render('main/accueil.html.twig');
+    }
 
-    #[Route('/about', name: 'about')]
-public function about(): Response
-{
-    return $this->render('main/about.html.twig');
-}
+    #[Route('/projets', name: 'projets')]
+    public function projets(): Response
+    {
+        return $this->render('main/projets.html.twig');
+    }
+
+    #[Route('/cv', name: 'cv')]
+    public function cv(): Response
+    {
+        return $this->render('main/CV.html.twig');
+    }
 
     #[Route('/contact', name: 'contact')]
-public function contact(): Response
-{
-    return $this->render('main/contact.html.twig');
-
-}
-
-    #[Route('/hello', name: 'hello')]
-public function hello(): Response
-{
-    return $this->render('main/hello.html.twig', [
-        'prenom' => 'Yahya',
-        'date' => date('27/01/2026')
-    ]);
-}
-#[Route('/hello/{name}', name: 'helloName')]
-public function helloName(string $name): Response
-{
-    return $this->render('main/hello_name.html.twig', [
-        'name' => $name,
-    ]);
-}
+    public function contact(): Response
+    {
+        return $this->render('main/contact.html.twig');
+    }
 }

@@ -1,9 +1,77 @@
-<h1>Accueil</h1>
-<p>Bienvenue sur mon site Symfony</p>
+{% extends 'base.html.twig' %}
 
-<nav>
-    <a href="{{ path('about') }}">À propos</a> |
-    <a href="{{ path('contact') }}">Contact</a>
-</nav>
-<hr>
+{% block title %}Accueil{% endblock %}
 
+{% block body %}
+<section class="section hero">
+    <h1>Yahya Boubaker</h1>
+
+    <p>
+        Développeur <strong>Fullstack</strong> en formation, avec une forte appétence
+        pour le <strong>back-end</strong> et la conception d’applications web
+        fiables, structurées et maintenables.
+    </p>
+
+    <p>
+        Actuellement en <strong>Bac+3 Développement Web & Mobile</strong> en alternance,
+        je me forme activement à travers des projets concrets,
+        aussi bien académiques que personnels.
+        J’accorde une importance particulière à la
+        <strong>qualité du code</strong>, à la logique métier
+        et aux bonnes pratiques.
+    </p>
+
+    <div class="actions">
+        <a href="{{ path('projets') }}" class="btn">Découvrir mes projets</a>
+        <a href="{{ path('cv') }}" class="btn-outline">Voir mon CV</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Mon approche du développement</h2>
+
+    <p>
+        Pour moi, le développement ne se limite pas à “faire fonctionner” une application.
+        Je cherche à comprendre les besoins, à structurer correctement le projet
+        et à produire un code lisible, évolutif et sécurisé.
+    </p>
+
+    <p>
+        J’aime travailler sur des projets où je peux réfléchir à l’architecture,
+        à la séparation des responsabilités (MVC),
+        et à la manière dont les données circulent entre le back-end et le front-end.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Ce que je fais concrètement</h2>
+
+    <div class="cards">
+        <div class="card">
+            <strong>Développement Web</strong>
+            <p>
+                Création d’applications web modernes,
+                de la conception à la mise en production,
+                avec une attention particulière portée à l’expérience utilisateur.
+            </p>
+        </div>
+
+        <div class="card">
+            <strong>Back-end & API</strong>
+            <p>
+                Développement de logique métier, gestion des bases de données,
+                mise en place d’API REST, authentification et sécurité.
+            </p>
+        </div>
+
+        <div class="card">
+            <strong>Apprentissage continu</strong>
+            <p>
+                Projets personnels, veille technologique
+                et expérimentation de nouvelles technologies
+                pour progresser en permanence.
+            </p>
+        </div>
+    </div>
+</section>
+{% endblock %}

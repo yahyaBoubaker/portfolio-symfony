@@ -1,0 +1,40 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}CV{% endblock %}
+
+{% block body %}
+<section class="section">
+    <h1>Curriculum Vitae</h1>
+
+    <p>
+        Vous trouverez ci-dessous mon CV détaillant
+        mon parcours, mes compétences techniques
+        et mes expériences professionnelles.
+    </p>
+
+    <p>
+        Je suis actuellement à la recherche d’une
+        <strong>alternance</strong> pour la rentrée 2025,
+        dans le domaine du développement web ou logiciel.
+    </p>
+
+    <div class="actions">
+        <a href="{{ asset('assets/cv/CV_Yahya_Boubaker.pdf') }}" class="btn" target="_blank">
+            Télécharger le CV
+        </a>
+        <a href="https://yahyaboubaker.com" class="btn-outline" target="_blank">
+            Portfolio en ligne
+        </a>
+    </div>
+
+    <div class="cv-viewer">
+       <object
+    data="{{ asset('assets/cv/CV_Yahya_Boubaker.pdf') }}"
+    type="application/pdf"
+    width="100%"
+    height="900px">
+</object>
+    </div>
+</section>
+
+{% endblock %}

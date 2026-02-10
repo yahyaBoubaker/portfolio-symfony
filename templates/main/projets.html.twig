@@ -1,0 +1,59 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Projets{% endblock %}
+
+{% block body %}
+<section class="section">
+    <h1>Projets</h1>
+
+    <p>
+        Ces projets ont été réalisés dans le cadre de ma formation
+        et de mon apprentissage personnel.
+        Ils me permettent de mettre en pratique mes connaissances
+        et de mieux comprendre les enjeux du développement logiciel.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <strong>Portfolio personnel</strong>
+            <p>
+                Développement d’un site vitrine avec Symfony et Twig
+                afin de présenter mon profil, mon parcours
+                et mes réalisations.
+            </p>
+            <p>
+                Ce projet m’a permis de travailler sur la structuration
+                d’une application Symfony, le routage,
+                l’intégration de templates et le déploiement local.
+            </p>
+        </div>
+
+        <div class="card">
+            <strong>Application .NET</strong>
+            <p>
+                Application console développée en C# permettant
+                la gestion de clients, prestations et facturation,
+                avec authentification et persistance des données.
+            </p>
+            <p>
+                J’ai travaillé sur la logique métier,
+                la structuration du code et l’utilisation de SQL Server.
+            </p>
+        </div>
+
+        <div class="card">
+            <strong>Site e-commerce</strong>
+            <p>
+                Application web avec un front-end Angular
+                et un back-end .NET exposant une API REST.
+            </p>
+            <p>
+                Gestion des produits, des commandes
+                et mise en place d’un système d’authentification.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+{% endblock %}
